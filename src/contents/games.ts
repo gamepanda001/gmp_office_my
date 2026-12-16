@@ -1004,7 +1004,12 @@ export function gameCompare(a: Game, b: Game): number {
 
 export const sortedGames = games.slice().sort(gameCompare);
 
+// Magic Poker games kept out of the /games hero carousel: Boss Duel, Hands Up, Final Table.
+// Matched by game_code because these rows have an empty id in the sheet.
+const carouselExcludedGameCodes = ["gp_table_111", "gp_table_112", "gp_table_113"];
+
 export const gameCarousels = sortedGames
+  .filter((game) => !carouselExcludedGameCodes.includes(game.game_code))
   .slice(0, 3)
   .map(({ id, slug, heroImageBg, heroImageBgColor, heroImageFg, heroImageMobile, icon }) => ({
     id,
