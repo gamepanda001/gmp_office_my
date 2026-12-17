@@ -12,6 +12,8 @@
     "features": [
       "Auto Bet",
       "Increasing Multiplier",
+      "Difficulty Level Selectable",
+      "Jackpot",
       "Multi-Step"
     ],
     "icon": "https://static.gaming-panda.com/[gp_crash_105]_icon_1797479789281.png",
@@ -21,7 +23,7 @@
     "heroImageFg": "https://static.gaming-panda.com/[gp_crash_105]_heroImageFg_1797480342881.png",
     "heroImageBg": "https://static.gaming-panda.com/[gp_crash_105]_heroImageBg_1797480400392.png",
     "heroImageMobile": "https://static.gaming-panda.com/[gp_crash_105]_heroImageMobile_1797480467464.png",
-    "screenshots": "https://static.gaming-panda.com/[gp_crash_105]_screenshot_loading_1797482395712.png\n，\nhttps://static.gaming-panda.com/[gp_crash_105]_screenshot_gameplay_1797482420176.png\n，\nhttps://static.gaming-panda.com/[gp_crash_105]_screenshot_bigwin_1797482866368.png",
+    "screenshots": "https://static.gaming-panda.com/[gp_crash_105]_screenshot_loading_1797489589277.png\n，\nhttps://static.gaming-panda.com/[gp_crash_105]_screenshot_maingame_1797489688718.png\n，\nhttps://static.gaming-panda.com/[gp_crash_105]_screenshot_bigwin_1797489738293.png",
     "maxodd": "10,000X",
     "volatility": "Medium High",
     "sharepic": "https://static.gaming-panda.com/[gp_crash_105]_sharepic_1797480557073.png",
