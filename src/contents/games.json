@@ -1,6 +1,35 @@
 [
   {
     "id": "",
+    "name": "CANDY DASH",
+    "title": "CANDY DASH",
+    "desc": "Step into the glittering candy kingdom as Mr. Candy, the mischievous mouse, and dash across the board to gobble up the sweetest treasures in Candy Dash.\nHidden sugar bombs shift with every move, so collect Credit candies, grab value-boosting Sweets, and hunt for lucky Scatters before the board blows.\nDare to push your luck? Keep running for a bigger haul or cash out at the right moment, and win UP to 10,000X!\nYour sweet adventure starts now, so outsmart the bombs, fill your pockets, and bring the candy treasure home. Win UP to 10,000X in Candy Dash!\n ",
+    "releaseDate": 46373,
+    "category": "Crash",
+    "status": 1,
+    "weight": 999,
+    "rtp": "97%",
+    "features": [
+      "Auto Bet",
+      "Increasing Multiplier",
+      "Multi-Step"
+    ],
+    "icon": "https://static.gaming-panda.com/[gp_crash_105]_icon_1797479789281.png",
+    "cover": "https://static.gaming-panda.com/[gp_crash_105]_cover_1797480102681.png",
+    "card": "https://static.gaming-panda.com/[gp_crash_105]_card_1797480274345.png",
+    "cardBgColor": "rgba(252,137,36,100)",
+    "heroImageFg": "https://static.gaming-panda.com/[gp_crash_105]_heroImageFg_1797480342881.png",
+    "heroImageBg": "https://static.gaming-panda.com/[gp_crash_105]_heroImageBg_1797480400392.png",
+    "heroImageMobile": "https://static.gaming-panda.com/[gp_crash_105]_heroImageMobile_1797480467464.png",
+    "screenshots": "https://static.gaming-panda.com/[gp_crash_105]_screenshot_loading_1797482395712.png\n，\nhttps://static.gaming-panda.com/[gp_crash_105]_screenshot_gameplay_1797482420176.png\n，\nhttps://static.gaming-panda.com/[gp_crash_105]_screenshot_bigwin_1797482866368.png",
+    "maxodd": "10,000X",
+    "volatility": "Medium High",
+    "sharepic": "https://static.gaming-panda.com/[gp_crash_105]_sharepic_1797480557073.png",
+    "hotgame": "",
+    "game_code": "gp_crash_109"
+  },
+  {
+    "id": "",
     "name": "BOSS DUEL",
     "title": "BOSS DUEL",
     "desc": "Face off against fearsome monsters in Boss Duel, where every poker hand is a battle for glory. Earn stars with each victory and climb toward the bigger rewards hidden behind every boss. Choose the right boss for your strategy, then call on the power of your magic cards to turn the tables. Claim your stars and win UP to 630X!",
