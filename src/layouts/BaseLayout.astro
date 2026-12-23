@@ -2,9 +2,10 @@
 import "../styles/index.css";
 import { css } from "../../styled-system/css";
 import { Image } from "astro:assets";
-import { container, stack } from "../../styled-system/patterns";
+import { container } from "../../styled-system/patterns";
 import plus18 from "../assets/18+.png";
-import gcbSvg from "../assets/gcb.svg";
+// Anjouan license badge, shield only, without any verification status mark (no verification link yet)
+import licenseBadge from "../assets/anjouan-badge.png";
 import GLI from "../assets/GLI.png";
 import logoSvg from "../assets/logo.svg";
 
@@ -38,8 +39,6 @@ interface Props {
 
 const { navItems, title, description, keywords, image, type, pagePath, gameData } = Astro.props;
 
-const gcbLink =
-  "https://cert.gcb.cw/certificate?id=ZXlKcGRpSTZJa3A2TldKVFEzQmtWVmw1VDJ3dllYRXpOVGhuTTJjOVBTSXNJblpoYkhWbElqb2lZa0pESzFSMldERlJZMVJ2VUZFeldIQjVRVGRRZW10UVMzWlpORzlDU0hOTmFrZHhUM3BOVFZkQ1dUMGlMQ0p0WVdNaU9pSmlNbU0wWWpCbVpUWmxZbVU0T1dabVltRTNNalV6WlRkalpUSTBORGxoTm1NeU56RXlaak13TjJVeFlUa3pOR1E1TVRaak1qWTNZamsyTWpBMllqZ3lJaXdpZEdGbklqb2lJbjA9";
 const cliLink = "https://access.gaminglabs.com/Certificate/Index?i=600";
 
 // 页脚法律信息链接（牌照要求的三份政策页面）
@@ -118,95 +117,84 @@ const policyLinks = [
           </nav>
         </div>
       </div>
-      <div
-        class:list={[
-          container({ maxWidth: "1200px", px: "24px" }),
-          stack({
-            direction: { base: "column", md: "row" },
-            alignItems: "center",
-            justifyContent: "space-between",
-            my: { base: "32px", md: "48px" },
-            gap: { base: "24px", md: "12px" },
-          }),
-        ]}
-      >
-        <div
+      <!-- Licensing: badges on the left (Anjouan license, then 18+ and GLI), statement on the right. The Anjouan badge
+           is intentionally not a link until the official verification URL is available. -->
+      <div class={container({ maxWidth: "1200px", px: "24px" })}>
+        <section
+          aria-label="Licensing information"
           class={css({
-            textAlign: { base: "center", md: "right" },
             display: "flex",
-            justifyContent: "space-between",
+            flexDirection: { base: "column", md: "row" },
             alignItems: "center",
-            flexDirection: {
-              base: "column",
-              md: "row",
-            },
+            gap: { base: "16px", md: "40px" },
+            mt: { base: "24px", md: "32px" },
+            mb: { base: "32px", md: "48px" },
+            p: { base: "20px 16px", md: "20px 24px 20px 40px" },
+            bgColor: "#FFFFFF",
+            border: "1px solid #EDEDED",
+            borderRadius: "8px",
           })}
         >
           <div
             class={css({
               display: "flex",
-              // justifyContent: "space-between",
-              justifyContent: "flex-start",
+              flexDirection: "column",
               alignItems: "center",
-              // width: "209px",
-              marginBottom: {
-                base: "20px",
-                md: "0px",
-              },
+              gap: "16px",
+              flexShrink: 0,
             })}
           >
-            <Image src={plus18} width={48} height={48} alt="18+ age restriction symbol" class={css({ display: "inline" })} />
-            <div class={css({ width: "1px", height: "42px", bgColor: "#E2E2E2", margin: "0px 40px" })}></div>
-
-            <div class={css({ display: "flex", gap: "16px", alignItems: "center", flexShrink: 0 })}>
-              <a href={gcbLink} target="_blank">
+            <Image
+              src={licenseBadge}
+              width={120}
+              height={120}
+              alt="Anjouan gaming license badge"
+              class={css({ display: "block", width: { base: "96px", md: "120px" }, height: "auto" })}
+            />
+            <div class={css({ display: "flex", alignItems: "center", gap: "16px" })}>
+              <Image src={plus18} width={36} height={36} alt="18+ age restriction symbol" class={css({ display: "block" })} />
+              <div class={css({ width: "1px", height: "32px", bgColor: "#E2E2E2" })}></div>
+              <a href={cliLink} target="_blank">
                 <Image
-                  src={gcbSvg}
-                  width={60}
-                  height={34}
-                  alt="Gaming Control Board logo"
-                  class={css({ display: "inline", cursor: "pointer" })}
+                  src={GLI}
+                  width={84}
+                  height={30}
+                  alt="Gaming Labs Certified logo"
+                  class={css({ display: "block", cursor: "pointer" })}
                 />
               </a>
-              <!-- <Image src={GLI} width={66} height={30} alt="GLI certification logo" class={css({ display: "inline", cursor: "pointer" })} /> -->
-              <div>
-                <a href={cliLink} target="_blank">
-                  <Image
-                    src={GLI}
-                    width={106}
-                    height={38}
-                    alt="Gaming Control Board logo"
-                    class={css({ display: "inline", cursor: "pointer" })}
-                  />
-                </a>
-              </div>
             </div>
           </div>
-          <p
+          <div
             class={css({
-              textStyle: { base: "12_500_100", md: "16_500_100" },
+              display: "flex",
+              flexDirection: "column",
+              gap: "12px",
+              textStyle: { base: "13_500_150", md: "14_500_142" },
               color: "#6D7A7D",
-              marginLeft: {
-                base: "0px",
-                md: "49px",
-              },
-              flex: 1,
               textAlign: "left",
+              overflowWrap: "anywhere",
             })}
           >
-            <!-- <a href="" class={css({ color: "#01B6CF" })}>http://gaming-panda.com</a> is operated by Pistis Trade N.V., a company
-            incorporated under the laws of Curaçao with Company Number 162576 and has a valid Certificate of Operation.Pistis Trade
-            N.V. has an application (OGL/2024/1670/1153) for a gaming license in progress with the Curaçao Gaming Control Board.
-            Until that process is concluded, based on a transitional arrangement, the company is permitted to continue its operations
-            under this Certificate of Operation.This Certificate of Operation is subject to the National Ordinance on Offshore Games
-            of Hazard (Landsverordening buitengaatse hazardspelen, P.B. 1993, no. 63) (NOOGH) -->
-            This is to certify that&nbsp;<a href="https://gaming-panda.com" class={css({ color: "#01B6CF" })}
-              >gaming-panda.com</a
-            > is operated by Pistis Trade N.V., a company incorporated under the laws of Curaçao with Company Number 162576 and licensed
-            by the Curaçao Gaming Authority to offer games of chance under license number OGL/2024/1670/1153 in accordance with the
-            National Ordinance on Games of Chance (Landsverordening op de kansspelen, P.B. 2024, no. 157).
-          </p>
-        </div>
+            <p>
+              gaming-panda.com is owned and operated by <span class={css({ whiteSpace: "nowrap" })}>3-102-964765</span> SRL
+            with registration number <span class={css({ whiteSpace: "nowrap" })}>3-102-964765</span>, registered
+              address: PROVINCE 01 SAN JOSE, CANTON 15 MONTES DE OCA, SAN PEDRO, DENT NEIGHBORHOOD, FOUR HUNDRED METERS NORTH AND
+              FIFTY METERS EAST OF AUTOMERCADO, OFIDENT BUILDING, OFFICE NUMBER THREE. Contact us at&nbsp;<a
+                href="mailto:support@gaming-panda.com"
+                class={css({ color: "#01B6CF" })}>support@gaming-panda.com</a
+              >.
+            </p>
+            <p>
+              gaming-panda.com is licensed and regulated by the Government of the Autonomous Island of Anjouan, Union of Comoros
+              and operates under License No. <span class={css({ whiteSpace: "nowrap" })}>ALSI-202608036-F12</span>.
+            </p>
+            <p>
+              gaming-panda.com has passed all regulatory compliance and is legally authorized to conduct gaming operations for any
+              and all games of chance and wagering.
+            </p>
+          </div>
+        </section>
       </div>
       <!-- <hr class={css({ borderTop: "8px solid #F74774" })} /> -->
       <div class="modal-portal"></div>
