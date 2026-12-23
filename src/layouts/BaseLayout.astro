@@ -4,7 +4,7 @@ import { css } from "../../styled-system/css";
 import { Image } from "astro:assets";
 import { container } from "../../styled-system/patterns";
 import plus18 from "../assets/18+.png";
-// Anjouan license badge, shield only, without any verification status mark (no verification link yet)
+// Anjouan license badge (verified seal). Not linked until the official verification URL is available
 import licenseBadge from "../assets/anjouan-badge.png";
 import GLI from "../assets/GLI.png";
 import logoSvg from "../assets/logo.svg";
@@ -146,10 +146,10 @@ const policyLinks = [
           >
             <Image
               src={licenseBadge}
-              width={120}
-              height={120}
+              width={180}
+              height={256}
               alt="Anjouan gaming license badge"
-              class={css({ display: "block", width: { base: "96px", md: "120px" }, height: "auto" })}
+              class={css({ display: "block", height: { base: "112px", md: "140px" }, width: "auto" })}
             />
             <div class={css({ display: "flex", alignItems: "center", gap: "16px" })}>
               <Image src={plus18} width={36} height={36} alt="18+ age restriction symbol" class={css({ display: "block" })} />
