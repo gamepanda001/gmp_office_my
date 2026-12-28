@@ -1,6 +1,37 @@
 [
   {
     "id": "",
+    "name": "SUGAR HEIST",
+    "title": "SUGAR HEIST",
+    "desc": "Step into the sweetest vault in town and swipe your way through a dazzling world of candies and gems in Sugar Heist. Link candies to crack open the gems below, then create Rainbow Wilds, Bombs, Color Collectors and Vault Breakers to blast through the board. Unlock the power of POWER, WEALTH and MIDAS for upgraded gems, free swipes and golden riches, or jump straight into the action with Golden Bet and Buy Feature. Win UP to 5,000X! The heist starts now, so link, crack and grab the treasure before the vault closes. Win UP to 5,000X in Sugar Heist!",
+    "releaseDate": 46384,
+    "category": "Arcade",
+    "status": 1,
+    "weight": 999,
+    "rtp": "97.1%",
+    "features": [
+      "Auto Bet",
+      "Buy Feature",
+      "Increasing Multiplier",
+      "Jackpot",
+      "Extra Bet"
+    ],
+    "icon": "https://static.gaming-panda.com/[gp_arcade_106]_icon_1798447280231.png",
+    "cover": "https://static.gaming-panda.com/[gp_arcade_106]_cover_1798447367019.png",
+    "card": "https://static.gaming-panda.com/[gp_arcade_106]_card_1798447371435.png",
+    "cardBgColor": "rgba(255,182,46,100)",
+    "heroImageFg": "https://static.gaming-panda.com/[gp_arcade_106]_heroImageFg_1798447375319.jpg",
+    "heroImageBg": "https://static.gaming-panda.com/[gp_arcade_106]_heroImageBg_1798447380069.jpg",
+    "heroImageMobile": "https://static.gaming-panda.com/[gp_arcade_106]_heroImageMobile_1798447384353.png",
+    "screenshots": "https://static.gaming-panda.com/screenshot_loading_1798447388370.png\n，\nhttps://static.gaming-panda.com/screenshot_maingame_1798447390436.png\n，\nhttps://static.gaming-panda.com/screenshot_bigwin_1798447779578.png",
+    "maxodd": "5,000X",
+    "volatility": "Medium",
+    "sharepic": "https://static.gaming-panda.com/[gp_arcade_106]_sharepic_1798447395637.png",
+    "hotgame": "",
+    "game_code": "gp_arcade_106"
+  },
+  {
+    "id": "",
     "name": "CANDY DASH",
     "title": "CANDY DASH",
     "desc": "Step into the glittering candy kingdom as Mr. Candy, the mischievous mouse, and dash across the board to gobble up the sweetest treasures in Candy Dash.\nHidden sugar bombs shift with every move, so collect Credit candies, grab value-boosting Sweets, and hunt for lucky Scatters before the board blows.\nDare to push your luck? Keep running for a bigger haul or cash out at the right moment, and win UP to 10,000X!\nYour sweet adventure starts now, so outsmart the bombs, fill your pockets, and bring the candy treasure home. Win UP to 10,000X in Candy Dash!\n ",
